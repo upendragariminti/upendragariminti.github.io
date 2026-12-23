@@ -1,0 +1,10 @@
+{
+  "name": "upendra-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/machine.js --bundle --minify --format=esm --outfile=assets/machine.js"
+  },
+  "dependencies": { "three": "0.186.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
